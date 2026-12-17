@@ -94,7 +94,7 @@ export default function Hero() {
           </div>
           <div className="absolute -bottom-5 -left-3 rounded-2xl border border-line bg-paper px-5 py-3 shadow-lg sm:-left-6">
             <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-mute">Tourism marketing</p>
-            <p className="text-sm font-medium text-ink">Toddyland Tours · Remote</p>
+            <p className="text-sm font-medium text-ink">Software Engineering UG</p>
           </div>
         </motion.div>
       </div>
